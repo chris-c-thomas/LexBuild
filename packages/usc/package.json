@@ -59,7 +59,7 @@
     "@types/yauzl": "^2.10.3",
     "tsup": "^8",
     "typescript": "^5.8",
-    "vitest": "^3"
+    "vitest": "^4"
   },
   "engines": {
     "node": ">=22"

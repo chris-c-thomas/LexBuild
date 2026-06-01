@@ -24,7 +24,7 @@
     "@tailwindcss/typography": "^0.5.16",
     "@tailwindcss/vite": "^4.1.8",
     "@tanstack/react-virtual": "^3.13.22",
-    "astro": "^6.1.6",
+    "astro": "^6.1.10",
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
     "gray-matter": "^4.0.3",
@@ -52,6 +52,6 @@
     "@types/react-dom": "^19.1.0",
     "prettier-plugin-tailwindcss": "^0.7.2",
     "typescript": "^5.8.0",
-    "vitest": "^3.2.4"
+    "vitest": "^4.1.0"
   }
 }
